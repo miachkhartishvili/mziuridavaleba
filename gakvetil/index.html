@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>ფილმების კოლექცია</h1>
+    <form id="add-form">
+      <label for="title">ფილმის დასახელება:</label>
+      <input
+        type="text"
+        id="title"
+        name="name"
+        placeholder="მაგ. Titanic"
+        required
+      />
+
+      <label for="duration">ხანგრძლივობა (წუთებში):</label>
+      <input
+        type="number"
+        id="duration"
+        name="ganre"
+        placeholder="მაგ. 194"
+        required
+      />
+
+      <label for="year">გამოშვების წელი:</label>
+      <input
+        type="number"
+        id="year"
+        name="releaseDate"
+        placeholder="მაგ. 1997"
+        required
+      />
+
+      <button type="submit">ფილმის დამატება</button>
+    </form>
+
+    <h2>ჩემი ფილმები:</h2>
+    <ul id="film-list"></ul>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,51 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+  font-weight: 300;
+  padding: 10px;
+}
+
+form label {
+  display: block;
+  font-size: 10px;
+  margin-top: 5px;
+  margin-bottom: 2px;
+}
+
+input[type="text"],
+input[type="number"] {
+  width: 250px;
+  padding: 3px;
+  font-size: 10px;
+}
+
+button {
+  padding: 4px 8px;
+  font-size: 10px;
+  margin-top: 5px;
+  background-color: cadetblue;
+  color: white;
+  border: none;
+  border-radius: 3px;
+}
+
+#film-list {
+  margin-top: 10px;
+  list-style-type: none;
+  padding-left: 0;
+}
+
+#film-list li {
+  background-color: cadetblue;
+  color: white;
+  padding: 6px;
+  border-radius: 5px;
+  margin-bottom: 5px;
+  font-size: 10px;
+}
